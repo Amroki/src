@@ -4,7 +4,7 @@ import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 import java.time.*;
 import java.time.format.DateTimeFormatter;
-
+// this class implements a countdown calculator that computes the time remaining until a specified target date and time. It uses Java Swing for the user interface and Java Time API for date and time calculations.
 public class CountdownCalculator {
     private JFrame frame;
     private JSpinner dateSpinner;
@@ -18,7 +18,6 @@ public class CountdownCalculator {
         frame.setLayout(new BorderLayout(8, 8));
 
         JPanel top = new JPanel(new FlowLayout(FlowLayout.LEFT, 8, 8));
-
         // Spinner for date/time selection
         SpinnerDateModel model = new SpinnerDateModel();
         dateSpinner = new JSpinner(model);
